@@ -1,18 +1,22 @@
 ### Hello World! 👋
 
-- 💼 I work professionally with AWS, Azure, and cloud technologies
-- 🧠 Previously maintained [Remmina](https://gitlab.com/Remmina/Remmina) remote desktop client (mirror: https://github.com/FreeRDP/Remmina)
-- 🌱 I'm currently learning Lua, Python frameworks, AWS services, and AI governance
-- 💬 Ask me about Linux, FreeBSD, UNIX, Cloud solutions, OpenShift, Puppet, shell scripting, AI governance, and more
-- 📫 How to reach me: RTFM ;-)
-- 😄 Pronouns: He, his, him
+I'm a Site Reliability Engineer in Lausanne, Switzerland. At work I do AWS governance: Organizations, Control Tower, policies, costs. Outside work I do open source.
 
-## Current Focus
+From 2014 to 2023 I maintained [Remmina](https://gitlab.com/Remmina/Remmina), the remote desktop client for Linux ([GitHub mirror](https://github.com/FreeRDP/Remmina)). Now I write about open source sustainability on [simbiosi.org](https://simbiosi.org).
 
-FreeBSD Container Orchestration (jails, ZFS, and VNET), EU Cyber Resilience Act
+#### Some things I made
 
-## Stats
+- [context-highlight](https://gitlab.com/antenore/context-highlight): context-aware syntax highlighting for Neovim, with TreeSitter and LSP
+- [nvim-dotdogs](https://gitlab.com/antenore/nvim-dotdogs): my Neovim config
+- [solarcv](https://github.com/antenore/solarcv): a LaTeX CV template with the Solarized colors, based on the Friggeri CV
+- [yunzii-b75-pro-max-clock](https://github.com/antenore/yunzii-b75-pro-max-clock): set the clock of a YUNZII keyboard from Linux, without the vendor's web app
 
-[![My GitHub Stats](https://github-readme-stats.vercel.app/api?username=antenore&show_icons=true&count_private=true&theme=tokyonight&hide_border=true)]()
+More on [GitLab](https://gitlab.com/antenore).
 
-[![My GitHub Language Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=antenore&langs_count=5&theme=tokyonight)]()
+#### Current interests
+
+FinOps, AI governance, the EU Cyber Resilience Act, FreeBSD jails with ZFS and VNET.
+
+💬 Ask me about Linux, FreeBSD, AWS, shell scripting or maintaining an open source project. Italian, English or French.
+
+📫 How to reach me: RTFM ;-)
